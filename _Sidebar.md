@@ -11,6 +11,8 @@
 
 * 전체일정보기
 * 회의록
+  * [2022-10-25 회의록](https://github.com/Comento-Hyune-c/issuetracker-01-02/wiki/2022-10-25-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  * [2022-10-28 회의록](https://github.com/Comento-Hyune-c/issuetracker-01-02/wiki/2022-10-28-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 4. 유용한 링크
 
