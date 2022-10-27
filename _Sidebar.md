@@ -2,6 +2,8 @@
 * 분석
 
 [조소영](https://github.com/Comento-Hyune-c/issuetracker-01-02.wiki.git)
+
+
 2. 협업환경
 
 * 팀소개
