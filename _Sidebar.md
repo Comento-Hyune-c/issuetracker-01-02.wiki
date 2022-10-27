@@ -1,7 +1,7 @@
 1. 프로젝트 
 * 분석
 
-  * [조소영](https://github.com/Comento-Hyune-c/issuetracker-01-02.wiki.git)
+  * [조소영](https://github.com/Comento-Hyune-c/issuetracker-01-02/wiki/%EC%A1%B0%EC%86%8C%EC%98%81(%EB%B6%84%EC%84%9D))
 
 
 2. 협업환경
