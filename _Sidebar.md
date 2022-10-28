@@ -11,6 +11,7 @@
 * 개발환경
 * 협업 컨벤션
   * [Git Convention](https://github.com/Comento-Hyune-c/issuetracker-01-02/wiki/%E2%80%8BGit-convention)
+  * [Naming Conventioin](https://github.com/Comento-Hyune-c/issuetracker-01-02/wiki/Naming-Convention)
 
 3. 개발일지
 
