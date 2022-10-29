@@ -4,7 +4,7 @@
   * [이선영](https://github.com/Comento-Hyune-c/issuetracker-01-02/wiki/%EC%9D%B4%EC%84%A0%EC%98%81-(%EB%B6%84%EC%84%9D))
 
 * 데이터베이스 설계
-  * [ERD](https://www.erdcloud.com/d/iJWMkGafZD9MmNJFo)
+  * [ERD](https://www.erdcloud.com/d/i846fnByFbXAyuQfJ)
 2. 협업환경
 
 * 팀소개
