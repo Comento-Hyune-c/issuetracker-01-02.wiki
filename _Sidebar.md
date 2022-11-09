@@ -23,5 +23,4 @@
 
 4. 유용한 링크
 
-* 깃허브 협업
-* 코드리뷰 방법
+* [참고자료](https://github.com/Comento-Hyune-c/issuetracker-01-02/wiki/%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
